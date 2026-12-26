@@ -18,8 +18,8 @@
   --color-muted: #61596a;
   --color-error: #a22b41;
   --color-success: #236547;
-  --hero-shade: rgb(0 0 0 / 78%);
-  --hero-fade: rgb(0 0 0 / 30%);
+  --hero-shade: var(--color-modal-overlay);
+  --hero-fade: rgb(0 0 0 / 12%);
   --catalog-gradient: linear-gradient(
     135deg,
     var(--color-primary),
@@ -87,6 +87,8 @@ body.dark-theme {
   --color-muted: #d3c7db;
   --color-error: #ffb4bc;
   --color-success: #9be0bc;
+  --hero-shade: rgb(0 0 0 / 78%);
+  --hero-fade: rgb(0 0 0 / 30%);
 }
 
 /* ================================================================
@@ -285,23 +287,28 @@ body,
   border-radius: var(--radius-md);
 }
 .burger-button span {
-  display: block;
+  grid-area: 1 / 1;
   width: 100%;
   height: 2px;
-  margin: var(--spacing-xs) 0;
   background-color: var(--color-white);
   transition:
     transform var(--motion),
     opacity var(--motion);
 }
-.burger-button.is-open span:nth-child(1) {
-  transform: translateY(6px) rotate(45deg);
+.burger-button span:first-child {
+  transform: translateY(-7px);
+}
+.burger-button span:last-child {
+  transform: translateY(7px);
+}
+.burger-button.is-open span:first-child {
+  transform: rotate(45deg);
 }
 .burger-button.is-open span:nth-child(2) {
   opacity: 0;
 }
-.burger-button.is-open span:nth-child(3) {
-  transform: translateY(-6px) rotate(-45deg);
+.burger-button.is-open span:last-child {
+  transform: rotate(-45deg);
 }
 
 /* --- Ссылки и счётчики --- */
@@ -1346,7 +1353,8 @@ body:has(.pic-dialog[open]) {
   position: relative;
   width: 100%;
   height: 400px;
-  background: var(--color-background) center / cover no-repeat;
+  background: var(--color-background) center / cover
+    no-repeat;
   overflow: hidden;
   border: 1px solid var(--color-border);
   border-radius: var(--radius-md);
@@ -1929,7 +1937,8 @@ input::placeholder {
     flex-wrap: wrap;
   }
   .burger-button {
-    display: block;
+    display: grid;
+    place-items: center;
   }
   .main-nav {
     display: none;
@@ -2103,6 +2112,7 @@ input::placeholder {
     grid-template-columns: 1fr;
     gap: var(--spacing-md);
   }
+  /* На телефоне характеристики идут под фотографией. */
   #productDetailsContent:empty {
     min-height: 592px;
   }
@@ -2142,6 +2152,8 @@ input::placeholder {
   .modal__window {
     padding: var(--spacing-md);
   }
+
+  /* Табы и отзывы на телефоне */
   .tabs {
     flex-wrap: wrap;
     gap: 0;
@@ -2180,6 +2192,8 @@ input::placeholder {
   .tab-content {
     padding-inline: var(--spacing-tight);
   }
+
+  /* Фильтры на телефоне */
   .filters {
     margin-inline: calc(-1 * var(--spacing-md));
   }

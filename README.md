@@ -8,6 +8,11 @@
 ##  Ссылки
 
 - **Figma-макет:** [(https://www.figma.com/design/SsPJN8GGiWAf3X8XivjhAn/%D0%A1%D0%B8%D1%80%D0%B5%D0%BD%D1%8C-UX-UI?node-id=4089-486)]
+- **GitHub Pages** [https://lemurlene.github.io/Lilac/]
+- **Смартфон** []
+- **Планшет** []
+- **Ноутбук** []
+- 
 
 ## Особенности реализации
 
