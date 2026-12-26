@@ -1,0 +1,364 @@
+<!doctype html>
+
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Главная — Сирень</title>
+    <link href="fonts/fonts.css" rel="stylesheet" />
+    <link href="styles.css" rel="stylesheet" />
+    <script defer="" src="data.js"></script>
+    <script defer="" src="script.js"></script>
+  </head>
+  <body class="home">
+    <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+    <header class="site-header">
+      <div class="logo">
+        <a href="index.html" aria-label="Сирень — на главную"
+          ><img width="230" height="58"
+            src="images/logo.svg"
+            alt="Сирень — саженцы сирени"
+            class="logo__image"
+        /></a>
+      </div>
+      <nav aria-label="Основная навигация" class="main-nav" id="mainNav">
+        <ul>
+          <li><a aria-current="page" href="index.html">Главная</a></li>
+          <li><a href="index.html#services">О нас</a></li>
+          <li><a href="catalog.html">Каталог</a></li>
+          <li><a href="contacts.html">Контакты</a></li>
+          <li><a href="reviews.html">Отзывы</a></li>
+          <li>
+            <a class="link-with-icon" href="favorites.html">
+              <img width="24" height="24" alt="" class="link-icon" src="images/Heart.svg" />
+              <span>Избранное</span>
+              <span id="favoritesCount">0</span>
+            </a>
+          </li>
+          <li>
+            <a class="link-with-icon" href="order.html">
+              <img width="24" height="24" alt="" class="link-icon" src="images/cart.svg" />
+              <span>Корзина</span>
+              <span id="ordersCount">0</span>
+            </a>
+          </li>
+        </ul>
+      </nav>
+      <button
+        aria-label="Переключить тему"
+        class="theme-toggle"
+        id="themeToggle"
+        type="button"
+        data-tooltip="Переключить тему"
+      >
+        <img width="24" height="24"
+          class="theme-icon theme-icon--moon"
+          src="images/moon.svg"
+          alt=""
+        /><img width="24" height="24" class="theme-icon theme-icon--sun" src="images/sun.svg" alt="" />
+      </button>
+      <button
+        aria-controls="mainNav"
+        aria-expanded="false"
+        aria-label="Открыть меню"
+        class="burger-button"
+        id="burgerButton"
+        type="button"
+        data-tooltip="Меню"
+      >
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </header>
+    <main class="main-container">
+      <section
+        class="slider-container"
+        id="slider"
+        aria-label="Слайды питомника"
+        aria-roledescription="карусель"
+      >
+        <img width="1376" height="768"
+          class="hero-photo"
+          alt="Заснеженные горы и сирень"
+          src="images/hero0.webp"
+          srcset="images/hero-mobile.webp 960w, images/hero0.webp 1376w"
+          sizes="100vw"
+          fetchpriority="high"
+        />
+        <div class="slider-content">
+          <p class="slider-caption">Питомник сирени</p>
+          <h1 class="slider-title">Зимостойкость<br />на высоте!</h1>
+          <p class="slider-subtitle">Цветём там, где другие мёрзнут</p>
+          <a class="slider-link" href="catalog.html"
+            >Перейти в каталог
+            <img
+              class="ui-icon"
+              src="images/arrow-right.svg"
+              width="24"
+              height="24"
+              alt=""
+          /></a>
+        </div>
+        <button type="button" class="arrow prev" aria-label="Предыдущий слайд">
+          <img
+            class="ui-icon"
+            src="images/chevron-left.svg"
+            width="24"
+            height="24"
+            alt=""
+          />
+        </button>
+        <button type="button" class="arrow next" aria-label="Следующий слайд">
+          <img
+            class="ui-icon"
+            src="images/chevron-right.svg"
+            width="24"
+            height="24"
+            alt=""
+          />
+        </button>
+        <div class="slider-controls">
+          <button
+            type="button"
+            class="slider-btn"
+            data-alt="Заснеженные горы и сирень"
+            data-photo="images/hero0.webp"
+            aria-label="Слайд 1. Зимостойкость"
+            aria-pressed="true"
+          ></button>
+          <button
+            type="button"
+            class="slider-btn"
+            data-alt="Розовое соцветие сирени"
+            data-photo="images/hero1.webp"
+            aria-label="Слайд 2. Цветение"
+            aria-pressed="false"
+          ></button>
+          <button
+            type="button"
+            class="slider-btn"
+            data-alt="Саженец в горшке у теплицы"
+            data-seedling
+            data-photo="images/hero2.webp"
+            aria-label="Слайд 3. Саженцы"
+            aria-pressed="false"
+          ></button>
+          <button
+            type="button"
+            class="slider-btn"
+            data-alt="Садовая дорожка между кустами сирени"
+            data-photo="images/hero3.webp"
+            aria-label="Слайд 4. Для сада"
+            aria-pressed="false"
+          ></button>
+          <button
+            type="button"
+            class="slider-btn"
+            data-alt="Сирень разных оттенков"
+            data-photo="images/hero4.webp"
+            aria-label="Слайд 5. Сорта"
+            aria-pressed="false"
+          ></button>
+        </div>
+        <span class="slide-state" aria-live="polite"></span>
+      </section>
+
+      <section class="services" id="services">
+        <h2>Наши преимущества</h2>
+        <div class="features-container">
+          <div class="feature-card">
+            <h3>Ассортимент</h3>
+            <p>Все цвета, размеры и интенсивность аромата</p>
+            <div class="feature-photo">
+              <img width="880" height="495"
+                src="images/benefit-color.webp"
+                loading="lazy"
+                alt="Разноцветные веточки цветущей сирени"
+              />
+            </div>
+          </div>
+          <div class="feature-card">
+            <h3>Помощь с выбором</h3>
+            <p>Подскажем, какой сорт подойдёт для вашего сада</p>
+            <div class="feature-photo">
+              <img width="880" height="551"
+                src="images/benefit-saved.webp"
+                loading="lazy"
+                alt="Сравнение сортов в альбоме"
+              />
+            </div>
+          </div>
+          <div class="feature-card">
+            <h3>Доставка и самовывоз</h3>
+            <p>Заберите саженцы в питомнике или закажите доставку.</p>
+            <div class="feature-photo">
+              <img width="880" height="551"
+                src="images/benefit-pickup.webp"
+                loading="lazy"
+                alt="Саженец в коробочке"
+              />
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="FAQ" id="FAQ">
+        <h2>Частые вопросы</h2>
+        <div class="accordion">
+          <div class="accordion-item">
+            <button
+              class="accordion-header"
+              type="button"
+              aria-expanded="false"
+            >
+              <span>Как оформить заказ?</span>
+              <img width="24" height="24" class="accordion-icon" src="images/plus.svg" alt="" />
+            </button>
+            <div class="accordion-content">
+              <p>
+                В корзине нажмите «Оформить заявку», укажите имя и телефон или
+                почту.
+              </p>
+            </div>
+          </div>
+          <div class="accordion-item" id="payment">
+            <button
+              class="accordion-header"
+              type="button"
+              aria-expanded="false"
+            >
+              <span>Способы оплаты</span>
+              <img width="24" height="24" class="accordion-icon" src="images/plus.svg" alt="" />
+            </button>
+            <div class="accordion-content">
+              <p>Мы принимаем карты, веточки и листики.</p>
+            </div>
+          </div>
+          <div class="accordion-item" id="delivery">
+            <button
+              class="accordion-header"
+              type="button"
+              aria-expanded="false"
+            >
+              <span>Способы доставки</span>
+              <img width="24" height="24" class="accordion-icon" src="images/plus.svg" alt="" />
+            </button>
+            <div class="accordion-content">
+              <p>Мы отправляем котиками, птицами и рыбками</p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="map" aria-labelledby="map-title">
+        <h2 id="map-title">Как нас найти</h2>
+        <p class="map-note">
+          Московская область, Красивый район, д.Сиреневая, д.1.
+        </p>
+        <div class="map__container">
+          <iframe
+            title="Сиреневый сад на Google Картах"
+            data-src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3171.215823552868!2d37.76254526870738!3d55.80386046182352!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x46b534e7db32f291%3A0x8eab8ad1130fc2a7!2z0KHQuNGA0LXQvdC10LLRi9C5INGB0LDQtA!5e0!3m2!1sru!2sru!4v1796533698259!5m2!1sru!2sru"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="strict-origin-when-cross-origin"
+          ></iframe>
+        </div>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <ul class="footer-nav">
+        <li>
+          <a href="index.html#services">О нас</a>
+        </li>
+        <li>
+          <a class="link-with-icon" href="index.html#delivery">
+            <img width="24" height="24" alt="" class="link-icon" src="images/Delivery.svg" />
+            <span>Доставка</span>
+          </a>
+        </li>
+        <li>
+          <a href="index.html#payment">Оплата</a>
+        </li>
+        <li>
+          <a class="openContacts" href="#">Контакты</a>
+        </li>
+        <li class="copy">
+          <p>© 2026 Елена. Все права защищены.</p>
+        </li>
+      </ul>
+    </footer>
+    <button
+      aria-label="Наверх"
+      class="scroll-to-top"
+      id="scrollToTop"
+      data-tooltip="Наверх"
+    >
+      <img width="24" height="24" src="images/arrow-up.svg" alt="" />
+    </button>
+    <div aria-hidden="true" class="modal" id="contactModal">
+      <div class="modal__overlay" data-modal-close=""></div>
+      <div
+        aria-labelledby="modalTitle"
+        aria-modal="true"
+        class="modal__window"
+        role="dialog"
+      >
+        <button
+          aria-label="Закрыть"
+          class="modal__close"
+          id="modalCloseButton"
+          type="button"
+        >
+          <img
+            class="ui-icon"
+            src="images/close.svg"
+            width="24"
+            height="24"
+            alt=""
+          />
+        </button>
+        <h2 class="contact-title" id="modalTitle">Ждём Вас в гости</h2>
+        <p class="contact-subtitle">
+          Московская область, Красивый район, д.Сиреневая, д.1.
+        </p>
+        <a
+          class="button button--secondary contact-button"
+          href="mailto:lenulika@ya.ru"
+          >Email</a
+        >
+        <a
+          class="button button--secondary contact-button"
+          href="tel:+74951234567"
+          >Телефон</a
+        >
+        <div>
+          <a
+            class="button button--secondary"
+            href="tel:+74951234567"
+            aria-label="Связаться в Telegram"
+            data-tooltip="Связаться в Telegram"
+          >
+            <img width="60" height="60" src="images/tg.svg" class="contact-icon" alt="" />
+          </a>
+          <a
+            class="button button--secondary"
+            href="tel:+74951234567"
+            aria-label="Связаться в WhatsApp"
+            data-tooltip="Связаться в WhatsApp"
+          >
+            <img width="60" height="60" src="images/WA.svg" class="contact-icon" alt="" />
+          </a>
+          <a
+            class="button button--secondary"
+            href="tel:+74951234567"
+            aria-label="Связаться в MAX"
+            data-tooltip="Связаться в MAX"
+          >
+            <img width="60" height="60" src="images/Max.svg" class="contact-icon" alt="" />
+          </a>
+        </div>
+        <img width="1000" height="777" loading="lazy" alt="Букет разноцветной сирени в вазе" src="images/bouquet.webp" />
+      </div>
+    </div>
+  </body>
+</html>

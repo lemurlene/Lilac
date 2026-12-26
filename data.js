@@ -1,0 +1,161 @@
+const products = [
+  {
+    id: 1,
+    name: "Красавица Москвы",
+    colorGroups: ["Pink"],
+    color: "нежно-розовый",
+    aroma: "сильный",
+    height: "350",
+    width: "300",
+    price: "500",
+    image: "images/Krasavitsa.webp",
+    isAvailable: true
+  },
+  {
+    id: 2,
+    name: "Сенсация",
+    colorGroups: ["Violet"],
+    color: "фиолетовый с белой каймой",
+    aroma: "лёгкий",
+    height: "400",
+    width: "80",
+    price: "500",
+    image: "images/Sensation.webp",
+    isAvailable: true
+  },
+  {
+    id: 3,
+    name: "Мадам Лемуан",
+    colorGroups: ["White"],
+    color: "белый",
+    aroma: "средний",
+    height: "300",
+    width: "300",
+    price: "950",
+    image: "images/Lemoine.webp",
+    isAvailable: false
+  },
+  {
+    id: 4,
+    name: "Александр Македонский",
+    colorGroups: ["Purple"],
+    color: "тёмно-пурпурный",
+    aroma: "лёгкий",
+    height: "90",
+    width: "90",
+    price: "2000",
+    image: "images/Alexander.webp",
+    isAvailable: true
+  },
+  {
+    id: 5,
+    name: "Огни Донбасса",
+    colorGroups: ["Raspberry", "Purple"],
+    color: "малиново-пурпурный",
+    aroma: "средний",
+    height: "300",
+    width: "250",
+    price: "500",
+    image: "images/Ogni.webp",
+    isAvailable: true
+  },
+  {
+    id: 6,
+    name: "Надежда",
+    colorGroups: ["Blue", "Violet"],
+    color: "сине-фиолетовый",
+    aroma: "средний",
+    height: "250",
+    width: "70",
+    price: "500",
+    image: "images/Nadezhda.webp",
+    isAvailable: true
+  },
+  {
+    id: 7,
+    name: "Индия",
+    colorGroups: ["Violet", "Purple"],
+    color: "фиолетово-пурпурный",
+    aroma: "сильный",
+    height: "200",
+    width: "80",
+    price: "1500",
+    image: "images/India.webp",
+    isAvailable: false
+  },
+  {
+    id: 8,
+    name: "Бюффон",
+    colorGroups: ["Pink", "Lilac"],
+    color: "розово-лиловый",
+    aroma: "сильный",
+    height: "250",
+    width: "350",
+    price: "500",
+    image: "images/Buffon.webp",
+    isAvailable: false
+  },
+  {
+    id: 9,
+    name: "Аметист",
+    colorGroups: ["Violet"],
+    color: "светло-фиолетовый",
+    aroma: "средний",
+    height: "80",
+    width: "70",
+    price: "500",
+    image: "images/Ametist.webp",
+    isAvailable: false
+  },
+  {
+    id: 10,
+    name: "Примроуз",
+    colorGroups: ["Cream"],
+    color: "кремово-жёлтый",
+    aroma: "лёгкий",
+    height: "300",
+    width: "200",
+    price: "500",
+    image: "images/Primrose.webp",
+    isAvailable: true
+  },
+];
+
+const reviews = [
+  {
+    id: 1,
+    author: "Барсик",
+    text: "Вообще-то у меня лапки, но тут всё получилось!",
+    date: "01.01.2026",
+  },
+  {
+    id: 2,
+    author: "Кис Кисыч",
+    text: "Мне эти когтеточки зашли, особенно белая, рекомендасьён",
+    date: "17.02.2026",
+  },
+  {
+    id: 3,
+    author: "Мурка",
+    text: "ЗаМУРРРчательный магазин",
+    date: "21.03.2026",
+  },
+  {
+    id: 4,
+    author: "Зайка",
+    text: "Брал в подарок, кожаные довольны",
+    date: "03.04.2026",
+  },
+  {
+    id: 5,
+    author: "Пушок",
+    text: "Доставили всё ок",
+    date: "27.05.2026",
+  },
+  {
+    id: 6,
+    author: "Мур Мурыч",
+    text: "магаз агонь",
+    date: "12.06.2026",
+  },
+];

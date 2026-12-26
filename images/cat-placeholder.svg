@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+  <title>Котик с цветком сирени</title>
+  <circle cx="64" cy="64" r="64" fill="#F3EDF5"/>
+  <path fill="#574168" d="M23 59C22 49 25 25 31 25Q38 25 53 42Q64 39 75 42Q90 25 97 25C103 25 106 49 105 59C124 87 101 108 64 108S4 87 23 59Z"/>
+  <g fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round">
+    <path stroke-width="3.5" d="M36 71C39 64 49 64 52 71M76 71C79 64 89 64 92 71M54 82Q57 89 64 83Q71 89 74 82"/>
+    <path stroke-width="2.6" d="M24 76L36 79M24 85L35 83M28 92L36 88M104 76L92 79M104 85L93 83M100 92L92 88"/>
+  </g>
+  <g transform="translate(93 50) rotate(-13)" fill="#D9A6E5">
+    <ellipse rx="5" ry="11.5"/>
+    <ellipse rx="12" ry="5"/>
+    <circle r="3" fill="#FFEDBF"/>
+  </g>
+</svg>
